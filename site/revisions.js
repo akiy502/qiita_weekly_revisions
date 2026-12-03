@@ -1,5 +1,10 @@
 window.REVISIONS = [
   {
+    "createdAt": "2026-12-02T20:12:30Z",
+    "id": "IkFydGljbGVTbmFwc2hvdC0xNjc4MDcyMSI=--59b134b208637e8fef46751ebdc50fbad7e745a8d97102cdfbbb0189258bc854",
+    "snapshotId": 16780721
+  },
+  {
     "createdAt": "2026-11-28T20:12:30Z",
     "id": "IkFydGljbGVTbmFwc2hvdC0xNjc2NDAwNCI=--2b38bc1f1c30278eca398d1a017111a6a3b9649108bc5ea2a2932269856438cf",
     "snapshotId": 16764004
